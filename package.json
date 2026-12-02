@@ -1,0 +1,13 @@
+{
+  "name": "flowpilot-bot",
+  "version": "2.1.0",
+  "description": "Automacao de chat (Telegram + Instagram) configurada por painel visual via Supabase",
+  "type": "module",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "telegram": "node bot.js",
+    "instagram": "node ig-server.js"
+  },
+  "engines": { "node": ">=18" }
+}
